@@ -75,7 +75,7 @@ source_id: int, atlas_coordinates: Vector2i) -> void:
 			current_position = next_position
 		else:
 			directions.shuffle()
-			for d in directions:
+			for d: Vector2i in directions:
 				if bounds.has_point(current_position + d):
 					current_position += d
 					break
